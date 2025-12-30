@@ -1,0 +1,84 @@
+
+    body {
+        text-align: center;
+        font-family: Arial;
+        
+    }
+
+    #game {
+        display: grid;
+        grid-template-columns: repeat(4, 70px);
+        gap: 10px;
+        justify-content: center;
+        margin-top: 20px;
+        margin-bottom: 20px;
+
+    }
+
+    h1{
+        margin-top: 20px;
+        font-size: 30px;
+        color: dodgerblue;
+        text-decoration-color: dodgerblue;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 5px;
+        font-weight: bold;
+        box-shadow: 0 0 10px dodgerblue;
+        transition: box-shadow 0.3s;
+
+
+    }
+
+    .card {
+        width: 70px;
+        height: 70px;
+        background: gray;
+        color: white;
+        font-size: 30px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .open {
+        background: dodgerblue;
+        transition: background 0.3s;
+
+    }
+
+    .matched {
+        background: green;
+        transition: background 0.3s;
+
+    }
+
+    button {
+        padding: 10px;
+        background: dodgerblue;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin-top: 30px;
+        font-size: 20px;
+        transition: background 0.3s;
+      
+    }
+
+    button:hover {
+        background: rgb(126, 126, 175);
+    }
+
+    p {
+        margin-top: 20px;
+        font-size: 20px;
+        
+    }
+
+    span {
+        font-size: 20px;
+    }
+
+
+
